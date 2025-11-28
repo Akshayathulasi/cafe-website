@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Coffee Glassmorphism</title>
+  <link rel="stylesheet" href="prac.css" />
+</head>
+<body>
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you. Fill out the form below and we’ll get back soon!</p>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("☕ Message Sent! We’ll contact you soon.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

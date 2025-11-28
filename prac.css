@@ -1,0 +1,123 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Coffee Gradient Background */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3e2723, #5d4037, #4e342e);
+  overflow: hidden;
+}
+
+/* Floating Blurred Circles */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  filter: blur(100px);
+  animation: move 10s infinite alternate ease-in-out;
+}
+
+.circle:nth-child(1) {
+  width: 300px;
+  height: 300px;
+  top: -60px;
+  left: -60px;
+}
+
+.circle:nth-child(2) {
+  width: 250px;
+  height: 250px;
+  bottom: -60px;
+  right: -60px;
+}
+
+@keyframes move {
+  from { transform: translateY(0px); }
+  to { transform: translateY(30px); }
+}
+
+/* Glassmorphism Contact Box */
+.contact-container {
+  position: relative;
+  width: 400px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  color: white;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  text-align: center;
+}
+
+.contact-container h2 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.contact-container p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 25px;
+}
+
+/* Input and Textarea */
+.contact-container input,
+.contact-container textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 14px;
+  backdrop-filter: blur(10px);
+}
+
+.contact-container input::placeholder,
+.contact-container textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Button */
+.contact-container button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-container button:hover {
+  background: #ffe0b2;
+  color: #3e2723;
+  box-shadow: 0 0 20px rgba(255, 224, 178, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .contact-container {
+    width: 90%;
+    padding: 30px;
+  }
+}
